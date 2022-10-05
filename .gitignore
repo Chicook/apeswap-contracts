@@ -27,7 +27,6 @@ node_modules
 npm-debug.log
 
 # local env variables
-.env
 
 # npm/yarn user settings
 .npmrc
@@ -60,3 +59,4 @@ allFiredEvents
 # hardhat
 cache
 artifacts
+config.bat
